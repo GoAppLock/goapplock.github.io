@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go App Lock — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f7faf8;
+    color: #14231b;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 8px; color: #15803d; }
+  h3 { font-size: 1rem; margin: 24px 0 6px; }
+  .date { color: #5c7466; margin: 0 0 32px; }
+  .summary {
+    background: #e7f6ec; border: 1px solid #b5e3c4; border-radius: 12px;
+    padding: 16px 20px; margin-bottom: 8px;
+  }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #d8e6dd; vertical-align: top; }
+  th { background: #eef5f0; }
+  .wrap { overflow-x: auto; }
+  code { background: #eef5f0; padding: 1px 6px; border-radius: 4px; font-size: 0.9em; }
+  a { color: #15803d; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #08140f; color: #eaf6ef; }
+    h2 { color: #22c55e; }
+    a { color: #22c55e; }
+    .date { color: #8ba598; }
+    .summary { background: #0e2117; border-color: #1c3a2b; }
+    th { background: #102018; }
+    th, td { border-color: #1c3a2b; }
+    code { background: #102018; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Go App Lock — Privacy Policy</h1>
+  <p class="date">Effective date: 12 September 2026</p>
+
+  <div class="summary">
+    <strong>In short:</strong>
+    <ul>
+      <li>We do not run servers for this app and we never receive your personal data.</li>
+      <li>Your master password and your list of locked apps stay on your device.</li>
+      <li>Purchases are processed by <strong>Google Play</strong>.</li>
+      <li>Ads are shown <strong>only if you choose the "Free with ads" plan</strong>. Those
+        ads are provided by <strong>Google AdMob</strong>, which collects some device data.
+        The Free and Premium plans show no ads.</li>
+    </ul>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>
+    Go App Lock ("the app") is published on Google Play by
+    <strong>Brati LLC</strong>. For any privacy question, contact us at
+    <a href="mailto:sakpinar@bratillc.com"><strong>sakpinar@bratillc.com</strong></a>.
+  </p>
+
+  <h2>2. Data stored only on your device</h2>
+  <p>
+    To work, the app keeps the following information locally. We do not operate any server
+    and this information is never sent to us.
+  </p>
+  <div class="wrap">
+  <table>
+    <tr><th>Information</th><th>Why</th><th>How it is stored</th></tr>
+    <tr>
+      <td>Your master password</td>
+      <td>To verify you when you open a locked app</td>
+      <td>The password itself is never stored. Only a key derived with PBKDF2-HMAC-SHA256
+        (random salt, 120,000 iterations) is kept, inside Android's encrypted storage.</td>
+    </tr>
+    <tr>
+      <td>The list of apps you chose to lock</td>
+      <td>To know which apps to protect</td>
+      <td>Android encrypted storage</td>
+    </tr>
+    <tr>
+      <td>Your settings (language, biometric unlock, and similar)</td>
+      <td>To remember your preferences</td>
+      <td>Android encrypted storage</td>
+    </tr>
+    <tr>
+      <td>Free trial start date and the plan you chose</td>
+      <td>To know which features are available to you</td>
+      <td>Android encrypted storage</td>
+    </tr>
+    <tr>
+      <td>Whether you have an active Premium purchase</td>
+      <td>To unlock Premium without contacting Google on every screen</td>
+      <td>The app's private storage, refreshed from Google Play</td>
+    </tr>
+    <tr>
+      <td>Names and icons of installed apps</td>
+      <td>To show the app list quickly</td>
+      <td>The app's private cache folder</td>
+    </tr>
+  </table>
+  </div>
+
+  <h2>3. Purchases (Google Play Billing)</h2>
+  <p>
+    Premium subscriptions and the one-time Premium purchase are processed entirely by Google
+    Play. We never see your payment card or billing details. The app only receives the status
+    of your purchase from Google Play so it can unlock Premium. Google's handling of payment
+    information is described in the
+    <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.
+  </p>
+  <p>
+    Subscriptions renew automatically until cancelled. You can cancel at any time in
+    <em>Google Play &gt; Payments &amp; subscriptions &gt; Subscriptions</em>.
+  </p>
+
+  <h2>4. Advertising (Google AdMob)</h2>
+  <p>
+    <strong>This section applies only if you choose the "Free with ads" plan.</strong>
+    The free trial, the Free plan and the Premium plan show no ads and do not load the
+    advertising service.
+  </p>
+  <p>
+    On the "Free with ads" plan the app shows a banner ad inside its own screens, provided by
+    Google AdMob. To show and measure ads, Google may collect:
+  </p>
+  <ul>
+    <li>device identifiers, including the Android advertising ID;</li>
+    <li>IP address and approximate location derived from it;</li>
+    <li>device and app information (model, operating system version, app version, language);</li>
+    <li>interactions with ads (views and taps).</li>
+  </ul>
+  <p>
+    This data is collected and processed by Google, not by us. See
+    <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>
+    and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  </p>
+
+  <h3>Your consent</h3>
+  <p>
+    If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks
+    for your consent through Google's consent form before any ads are requested. You can change
+    your choice at any time in <em>Go App Lock &gt; Settings &gt; Ad privacy choices</em>.
+  </p>
+
+  <h3>Opting out</h3>
+  <ul>
+    <li>Switch to the Free plan or to Premium: no ads are shown and the advertising service is not used.</li>
+    <li>Reset or delete your advertising ID in <em>Android Settings &gt; Privacy &gt; Ads</em>.</li>
+  </ul>
+  <p>
+    Ads are never shown on the lock screen that appears over your other apps.
+  </p>
+
+  <h2>5. Biometric data</h2>
+  <p>
+    Fingerprint and face unlock are handled entirely by the Android operating system through
+    the standard <code>BiometricPrompt</code> API. The app only receives a yes/no result.
+    It never has access to your fingerprint, face data or any biometric template.
+  </p>
+
+  <h2>6. Permissions and why they are needed</h2>
+  <div class="wrap">
+  <table>
+    <tr><th>Permission</th><th>Purpose</th></tr>
+    <tr>
+      <td>Usage access<br><code>PACKAGE_USAGE_STATS</code></td>
+      <td>Used only to read which app is currently in the foreground, so the lock screen can
+        be shown when you open a locked app. Usage history is not recorded, stored or shared.</td>
+    </tr>
+    <tr>
+      <td>Display over other apps<br><code>SYSTEM_ALERT_WINDOW</code></td>
+      <td>Used only to show the lock screen on top of the app you protected.</td>
+    </tr>
+    <tr>
+      <td>Foreground service<br><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+      <td>Keeps protection running while it is turned on. A permanent notification is always
+        visible while the service runs.</td>
+    </tr>
+    <tr>
+      <td>Notifications<br><code>POST_NOTIFICATIONS</code></td>
+      <td>Required on Android 13 and later to show the protection notification.</td>
+    </tr>
+    <tr>
+      <td>Biometrics<br><code>USE_BIOMETRIC</code></td>
+      <td>Lets you unlock with fingerprint or face instead of typing your password.</td>
+    </tr>
+    <tr>
+      <td>Run at startup<br><code>RECEIVE_BOOT_COMPLETED</code></td>
+      <td>Restarts protection after the device reboots, only if you had it turned on.</td>
+    </tr>
+    <tr>
+      <td>Battery optimization<br><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td>
+      <td>Optional. Lets you prevent the system from stopping protection in the background.</td>
+    </tr>
+    <tr>
+      <td>Internet and network state<br><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+      <td>Required by Google Play Billing to check purchases, and by Google AdMob to load ads
+        on the "Free with ads" plan. The app itself does not send your data anywhere.</td>
+    </tr>
+    <tr>
+      <td>Google Play purchases<br><code>com.android.vending.BILLING</code></td>
+      <td>Lets you buy Premium through Google Play.</td>
+    </tr>
+    <tr>
+      <td>Advertising ID and Android ad services<br><code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code></td>
+      <td>Added by Google AdMob. Used only on the "Free with ads" plan, subject to your consent
+        where required.</td>
+    </tr>
+  </table>
+  </div>
+
+  <h2>7. Sharing</h2>
+  <p>
+    We do not sell or share your personal data, and we do not receive it. Data processed by
+    Google Play (purchases) and Google AdMob ("Free with ads" plan only) is handled by Google
+    as described above.
+  </p>
+
+  <h2>8. Deleting your data</h2>
+  <p>
+    All data stored on your device is removed when you uninstall the app. You can also clear
+    it at any time from <em>Android Settings &gt; Apps &gt; Go App Lock &gt; Storage &gt; Clear storage</em>.
+    Your purchases are linked to your Google account and are kept by Google Play; uninstalling
+    the app does not cancel a subscription.
+  </p>
+
+  <h2>9. Children</h2>
+  <p>
+    The app is not directed at children under 13 and does not knowingly collect information
+    from children.
+  </p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>
+    If this policy changes, the updated version will be published at this address with a new
+    effective date.
+  </p>
+</main>
+</body>
+</html>
